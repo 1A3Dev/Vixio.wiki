@@ -1,4 +1,4 @@
-Here is a list of all valid permissions ([https://ci.dv8tion.net/job/JDA5/javadoc/net/dv8tion/jda/api/Permission.html](https://ci.dv8tion.net/job/JDA5/javadoc/net/dv8tion/jda/api/Permission.html)):
+Here is a list of all valid permissions:
 * administrator
 * ban members
 * create instant invite
@@ -28,7 +28,8 @@ Here is a list of all valid permissions ([https://ci.dv8tion.net/job/JDA5/javado
 * nickname manage
 * priority speaker
 * request to speak
-* use application commands, view audit logs
+* use application commands
+* view audit logs
 * view channel
 * view guild insights
 * voice connect
