@@ -1,8 +1,8 @@
-**1.8**
+**1.18**
 
-[Skript dev37c](https://github.com/SkriptLang/Skript/releases/tag/dev37c)
+[Skript 2.6.1](https://github.com/SkriptLang/Skript/releases/tag/2.6.1)
 
-[SkQuery 3.6.5](https://github.com/SkQuery/SkQuery/releases/tag/3.6.5)
+[SkQuery 4.1.5](https://github.com/SkQuery/SkQuery/releases/tag/4.1.5)
 ***
 **1.12**
 
@@ -10,8 +10,8 @@
 
 [SkQuery 4.1.4](https://github.com/SkQuery/SkQuery/releases/tag/4.1.4)
 ***
-**1.18**
+**1.8**
 
-[Skript 2.6.1](https://github.com/SkriptLang/Skript/releases/tag/2.6.1)
+[Skript dev37c](https://github.com/SkriptLang/Skript/releases/tag/dev37c)
 
-[SkQuery 4.1.5](https://github.com/SkQuery/SkQuery/releases/tag/4.1.5)
+[SkQuery 3.6.5](https://github.com/SkQuery/SkQuery/releases/tag/3.6.5)
