@@ -12,3 +12,4 @@ Here is a list of all the valid gateway intents:
 * direct messages
 * direct message reactions
 * direct message typing
+* message content
